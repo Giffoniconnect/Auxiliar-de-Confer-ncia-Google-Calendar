@@ -1,0 +1,6 @@
+{
+  "name": "Auxiliar de Conferência Google Calendar",
+  "description": "Um aplicativo auxiliar para o Google Calendar que sincroniza compromissos e tarefas com lembretes personalizados, suporte a modo offline, calendário integrado e dashboard completo de produtividade.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
